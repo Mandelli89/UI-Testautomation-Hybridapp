@@ -1,0 +1,16 @@
+services:
+  wdio:
+    build: .
+    container_name: UI-Testautomation-XTR
+    env_file:
+      - .env
+
+    environment:
+      PLATFORM: android
+      APPIUM_HOST: host.docker.internal
+      APPIUM_PORT: 4723
+
+    volumes:
+      - ./allure-results:/usr/src/app/allure-results
+
+    tty: true

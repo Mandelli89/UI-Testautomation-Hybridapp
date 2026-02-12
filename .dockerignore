@@ -1,0 +1,10 @@
+node_modules
+dist
+build
+.git
+.gitignore
+Dockerfile
+.vscode
+allure-results
+allure-report
+.env
